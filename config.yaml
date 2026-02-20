@@ -1,0 +1,8 @@
+max_risk_usd: 50
+symbols:
+  - XAUUSD
+  - EURUSD
+  - BTCUSD
+timeframe: M5
+retrain_interval_minutes: 60
+ensemble_agents: 5
